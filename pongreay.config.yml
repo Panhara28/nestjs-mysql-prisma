@@ -8,8 +8,8 @@ environments:
     appName: my-nestjs-api-uat
     imageName: my-nestjs-api
     envFileOnServer: /opt/pongreay/my-nestjs-api/uat.env
-    hostPort: 8080
-    containerPort: 8080
+    hostPort: 3000
+    containerPort: 3000
 
   production:
     server: panhara@172.20.15.41
@@ -17,5 +17,5 @@ environments:
     appName: my-nestjs-api
     imageName: my-nestjs-api
     envFileOnServer: /opt/pongreay/my-nestjs-api/production.env
-    hostPort: 8080
-    containerPort: 8080
+    hostPort: 3000
+    containerPort: 3000
