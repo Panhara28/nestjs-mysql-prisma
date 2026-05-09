@@ -1,0 +1,21 @@
+project: my-nestjs-api
+healthPath: /health
+
+environments:
+  uat:
+    server: panhara@172.20.15.41
+    branch: develop
+    appName: my-nestjs-api-uat
+    imageName: my-nestjs-api
+    envFileOnServer: /opt/pongreay/my-nestjs-api/uat.env
+    hostPort: 8080
+    containerPort: 8080
+
+  production:
+    server: panhara@172.20.15.41
+    branch: main
+    appName: my-nestjs-api
+    imageName: my-nestjs-api
+    envFileOnServer: /opt/pongreay/my-nestjs-api/production.env
+    hostPort: 8080
+    containerPort: 8080
