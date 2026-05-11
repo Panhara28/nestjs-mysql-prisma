@@ -8,7 +8,7 @@ environments:
     appName: my-nestjs-api-uat
     imageName: my-nestjs-api
     envFileOnServer: /home/sysapp01/my-nestjs-api/uat.env
-    hostPort: 8081
+    hostPort: 8082
     containerPort: 8080
 
   production:
