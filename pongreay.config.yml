@@ -1,5 +1,5 @@
 project: my-nestjs-api
-healthPath: /health
+healthPath: /
 
 environments:
   uat:
