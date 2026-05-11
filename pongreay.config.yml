@@ -7,7 +7,7 @@ environments:
     branch: develop
     appName: my-nestjs-api-uat
     imageName: my-nestjs-api
-    envFileOnServer: /opt/pongreay/my-nestjs-api/uat.env
+    envFileOnServer: /home/sysapp01/my-nestjs-api/uat.env
     hostPort: 8080
     containerPort: 8080
 
