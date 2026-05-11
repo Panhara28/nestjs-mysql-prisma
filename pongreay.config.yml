@@ -3,7 +3,7 @@ healthPath: /health
 
 environments:
   uat:
-    server: panhara@172.20.15.41
+    server: sysapp01@172.20.15.41
     branch: develop
     appName: my-nestjs-api-uat
     imageName: my-nestjs-api
@@ -12,7 +12,7 @@ environments:
     containerPort: 8080
 
   production:
-    server: panhara@172.20.15.41
+    server: sysapp01@172.20.15.41
     branch: main
     appName: my-nestjs-api
     imageName: my-nestjs-api
