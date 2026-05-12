@@ -30,7 +30,17 @@ describe('AppController (e2e)', () => {
       .expect('hello world');
   });
 
+  it('/api/v1/hello/env-title (GET)', () => {
+    process.env.ENV_TITLE = 'Hello From Another Universe';
+
+    return request(app.getHttpServer())
+      .get('/api/v1/hello/env-title')
+      .expect(200)
+      .expect('Hello From Another Universe');
+  });
+
   afterEach(async () => {
+    delete process.env.ENV_TITLE;
     await app.close();
   });
 });

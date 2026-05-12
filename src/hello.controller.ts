@@ -6,4 +6,9 @@ export class HelloController {
   getHello(): string {
     return 'hello world';
   }
+
+  @Get('env-title')
+  getEnvTitle(): string {
+    return process.env.ENV_TITLE ?? 'ENV_TITLE is not set';
+  }
 }
